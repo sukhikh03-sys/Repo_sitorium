@@ -1,0 +1,21 @@
+#Задача 1
+name = input("Укажите имя: ")
+surname = input("Укажите фамилию: ")
+answer = name + " " + surname
+print(f"Hello, {answer}")
+
+#Задача 2
+days = int(input("Введите количество дней: "))
+hours = days * 24
+minutes = days * 1440
+seconds = days * 86400
+print(f"Получается {hours} часов, {minutes} минут и {seconds} секунд")
+
+#Задача 3
+line = str(input("Вспомни первую строчку своего любимого стихотворения: "))
+length = len(line)
+print(f"Символов получается {length}")
+x = int(input("Введите начальную позицию - "))
+y = int(input("Введите конечную позицию - "))
+substring = line[x:y]
+print(f"Значит, вывожу '{substring}'")
